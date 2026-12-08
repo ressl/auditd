@@ -1,4 +1,8 @@
 # auditd Cookbook
+<!-- ressl-badges -->
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+![HTML](https://img.shields.io/badge/HTML-E34C26)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 [![Build Status](https://travis-ci.org/chef-cookbooks/auditd.svg?branch=master)](http://travis-ci.org/chef-cookbooks/auditd)
 [![Cookbook Version](https://img.shields.io/cookbook/v/auditd.svg)](https://supermarket.chef.io/cookbooks/auditd)
